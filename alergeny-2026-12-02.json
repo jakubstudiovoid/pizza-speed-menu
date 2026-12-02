@@ -1,0 +1,893 @@
+[
+  {
+    "category": "Polévky",
+    "name": "Jizerská česnečka",
+    "contains": [
+      1,
+      7,
+      9
+    ],
+    "source": "Odvozeno z receptury"
+  },
+  {
+    "category": "Polévky",
+    "name": "Vývar",
+    "contains": [
+      1,
+      3,
+      9
+    ],
+    "source": "Odvozeno z receptury"
+  },
+  {
+    "category": "Předkrmy",
+    "name": "Fuccacio",
+    "contains": [
+      1
+    ],
+    "source": "Odvozeno z receptury"
+  },
+  {
+    "category": "Pizza",
+    "name": "Americana",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Americana"
+  },
+  {
+    "category": "Pizza",
+    "name": "Asijská",
+    "contains": [
+      1,
+      6,
+      7,
+      8
+    ],
+    "source": "Asijská"
+  },
+  {
+    "category": "Pizza",
+    "name": "Bella",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Bella"
+  },
+  {
+    "category": "Pizza",
+    "name": "Bolognese",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Bolognese"
+  },
+  {
+    "category": "Pizza",
+    "name": "Bolsano",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Bolsano"
+  },
+  {
+    "category": "Pizza",
+    "name": "Brava",
+    "contains": [
+      1,
+      3,
+      7
+    ],
+    "source": "Brava"
+  },
+  {
+    "category": "Pizza",
+    "name": "Brusinková",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Brusinková"
+  },
+  {
+    "category": "Pizza",
+    "name": "Calzone",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Calzone"
+  },
+  {
+    "category": "Pizza",
+    "name": "Capricciosa",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Capricciosa"
+  },
+  {
+    "category": "Pizza",
+    "name": "Carlo Bruno",
+    "contains": [
+      1,
+      3,
+      7
+    ],
+    "source": "Carlo Bruno"
+  },
+  {
+    "category": "Pizza",
+    "name": "Čabája",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Čabája"
+  },
+  {
+    "category": "Pizza",
+    "name": "Emiliano",
+    "contains": [
+      1,
+      4,
+      7
+    ],
+    "source": "Emiliano"
+  },
+  {
+    "category": "Pizza",
+    "name": "Fausto",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Fausto"
+  },
+  {
+    "category": "Pizza",
+    "name": "Funghi",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Funghi"
+  },
+  {
+    "category": "Pizza",
+    "name": "Hawai",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Hawai"
+  },
+  {
+    "category": "Pizza",
+    "name": "Chorizo",
+    "contains": [
+      1,
+      7,
+      8
+    ],
+    "source": "Chorizo"
+  },
+  {
+    "category": "Pizza",
+    "name": "Kansas",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Kansas"
+  },
+  {
+    "category": "Pizza",
+    "name": "Krevetová",
+    "contains": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "source": "Krevetová"
+  },
+  {
+    "category": "Pizza",
+    "name": "Kuřecí",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Kuřecí"
+  },
+  {
+    "category": "Pizza",
+    "name": "Labůžo",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Labůžo"
+  },
+  {
+    "category": "Pizza",
+    "name": "Loupežnická",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Loupežnická"
+  },
+  {
+    "category": "Pizza",
+    "name": "Lovecká",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Lovecká"
+  },
+  {
+    "category": "Pizza",
+    "name": "Margherita",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Margherita"
+  },
+  {
+    "category": "Pizza",
+    "name": "Masový mix",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Masový Mix"
+  },
+  {
+    "category": "Pizza",
+    "name": "Mercanto Fabio",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Mercanto Fabio"
+  },
+  {
+    "category": "Pizza",
+    "name": "Messicana",
+    "contains": [
+      1,
+      3,
+      7
+    ],
+    "source": "Messicana"
+  },
+  {
+    "category": "Pizza",
+    "name": "Miláno",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Milano"
+  },
+  {
+    "category": "Pizza",
+    "name": "Monte Bianco",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Monte Bianco"
+  },
+  {
+    "category": "Pizza",
+    "name": "Niva speciál",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Niva Speciál"
+  },
+  {
+    "category": "Pizza",
+    "name": "Pancetta",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Pancetta"
+  },
+  {
+    "category": "Pizza",
+    "name": "Parmská se sušenými rajčaty",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Parmská se sušenými rajčaty"
+  },
+  {
+    "category": "Pizza",
+    "name": "Piccante",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Piccante"
+  },
+  {
+    "category": "Pizza",
+    "name": "Pizza Speed",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Pizza Speed"
+  },
+  {
+    "category": "Pizza",
+    "name": "Pražského uzenáře",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Pizza Pražského uzenáře"
+  },
+  {
+    "category": "Pizza",
+    "name": "Prosciutto Crudo",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Prosciutto Crudo"
+  },
+  {
+    "category": "Pizza",
+    "name": "Prosciutto e Olive",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Prosciutto e Olive"
+  },
+  {
+    "category": "Pizza",
+    "name": "Rooma",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Rooma"
+  },
+  {
+    "category": "Pizza",
+    "name": "Rustika",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Rustika"
+  },
+  {
+    "category": "Pizza",
+    "name": "Salamino",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Salamino"
+  },
+  {
+    "category": "Pizza",
+    "name": "Samuraj",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Samuraj"
+  },
+  {
+    "category": "Pizza",
+    "name": "Se šunkou",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Se šunkou"
+  },
+  {
+    "category": "Pizza",
+    "name": "Siciliana",
+    "contains": [
+      1,
+      4,
+      7
+    ],
+    "source": "Siciliana"
+  },
+  {
+    "category": "Pizza",
+    "name": "Šmak",
+    "contains": [
+      1,
+      3,
+      7
+    ],
+    "source": "Šmak"
+  },
+  {
+    "category": "Pizza",
+    "name": "Tonno e Cipolla",
+    "contains": [
+      1,
+      4,
+      7
+    ],
+    "source": "Tonno e Cipolla"
+  },
+  {
+    "category": "Pizza",
+    "name": "Tvarůžková",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Tvarůžková"
+  },
+  {
+    "category": "Pizza",
+    "name": "Vegana",
+    "contains": [
+      1
+    ],
+    "source": "Vegana"
+  },
+  {
+    "category": "Pizza",
+    "name": "Vegan Capricciosa",
+    "contains": [
+      1
+    ],
+    "source": "Vegan Capricciosa"
+  },
+  {
+    "category": "Pizza",
+    "name": "Vegan Verdura",
+    "contains": [
+      1
+    ],
+    "source": "Vegan Verdura"
+  },
+  {
+    "category": "Pizza",
+    "name": "Vegan Vegetariana",
+    "contains": [
+      1
+    ],
+    "source": "Vegan Vegetariana"
+  },
+  {
+    "category": "Pizza",
+    "name": "Vegetariana",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Vegetariana"
+  },
+  {
+    "category": "Pizza",
+    "name": "Quattro Formaggi",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Quattro Formaggi"
+  },
+  {
+    "category": "Pizza",
+    "name": "Quattro Stagioni",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Quattro Stagioni"
+  },
+  {
+    "category": "Saláty",
+    "name": "Osvěžující salát s kuřecím masem",
+    "contains": [
+      7
+    ],
+    "source": "Osvěžující salát s kuřecím masem"
+  },
+  {
+    "category": "Saláty",
+    "name": "Provensálský salát s kuřecím",
+    "contains": [
+      7
+    ],
+    "source": "Provensálský salát s kuřecím masem"
+  },
+  {
+    "category": "Saláty",
+    "name": "Řecký salát",
+    "contains": [
+      7
+    ],
+    "source": "Řecký salát"
+  },
+  {
+    "category": "Saláty",
+    "name": "Šopský salát",
+    "contains": [
+      7
+    ],
+    "source": "Šopský salát"
+  },
+  {
+    "category": "Přílohy",
+    "name": "Americké brambory",
+    "contains": [],
+    "source": "Americké brambory"
+  },
+  {
+    "category": "Přílohy",
+    "name": "Hranolky",
+    "contains": [],
+    "source": "Hranolky"
+  },
+  {
+    "category": "Přílohy",
+    "name": "Krokety",
+    "contains": [
+      1,
+      3
+    ],
+    "source": "Krokety"
+  },
+  {
+    "category": "Přílohy",
+    "name": "Bramboráčky",
+    "contains": [
+      1,
+      3
+    ],
+    "source": "Bramboráčky"
+  },
+  {
+    "category": "Přílohy",
+    "name": "Rýže",
+    "contains": [],
+    "source": "Rýže"
+  },
+  {
+    "category": "Přílohy",
+    "name": "Kečup",
+    "contains": [],
+    "source": "Kečup"
+  },
+  {
+    "category": "Přílohy",
+    "name": "Tatarka",
+    "contains": [
+      3,
+      10
+    ],
+    "source": "Tatarka"
+  },
+  {
+    "category": "Přílohy",
+    "name": "Dresing",
+    "contains": [
+      7
+    ],
+    "source": "Salátový dresink"
+  },
+  {
+    "category": "Lasagne",
+    "name": "Al Forno",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Lasagne Al Forno"
+  },
+  {
+    "category": "Lasagne",
+    "name": "Spinaci",
+    "contains": [
+      1,
+      3,
+      7
+    ],
+    "source": "Lasagne Spinaci"
+  },
+  {
+    "category": "Lasagne",
+    "name": "Quattro Formaggi",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Lasagne Quattro Formaggi"
+  },
+  {
+    "category": "Špagety",
+    "name": "A la panna",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Špagety A La Panna"
+  },
+  {
+    "category": "Špagety",
+    "name": "Bolognese",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Špagety Bolognese"
+  },
+  {
+    "category": "Špagety",
+    "name": "Carbonara",
+    "contains": [
+      1,
+      3,
+      7
+    ],
+    "source": "Špagety Carbonara"
+  },
+  {
+    "category": "Špagety",
+    "name": "Labůžo",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Špagety Labůžo"
+  },
+  {
+    "category": "Špagety",
+    "name": "Pepínovy",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Špagety Pepínovy"
+  },
+  {
+    "category": "Tortellini",
+    "name": "A la panna",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Tortellini A La Panna"
+  },
+  {
+    "category": "Tortellini",
+    "name": "Bolognese",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Tortellini Bolognese"
+  },
+  {
+    "category": "Tortellini",
+    "name": "Quattro Formaggi",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Tortellini Quattro Formaggi"
+  },
+  {
+    "category": "Gnocchi",
+    "name": "Bolognese",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Gnocchi Bolognese"
+  },
+  {
+    "category": "Gnocchi",
+    "name": "Pepínovy",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Gnocchi Pepínovy"
+  },
+  {
+    "category": "Gnocchi",
+    "name": "S kuřecím masem",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Gnocchi S kuřecím"
+  },
+  {
+    "category": "Gnocchi",
+    "name": "Quattro Formaggi",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Gnocchi Quattro Formaggi"
+  },
+  {
+    "category": "Kuřecí steaky",
+    "name": "Broccoli",
+    "contains": [
+      7
+    ],
+    "source": "Broccoli steak"
+  },
+  {
+    "category": "Kuřecí steaky",
+    "name": "Rokfór",
+    "contains": [
+      7,
+      8
+    ],
+    "source": "Rokfór steak"
+  },
+  {
+    "category": "Kuřecí steaky",
+    "name": "S hermelínem",
+    "contains": [
+      7
+    ],
+    "source": "S hermelínem"
+  },
+  {
+    "category": "Kuřecí steaky",
+    "name": "S broskví",
+    "contains": [
+      7
+    ],
+    "source": "S broskví"
+  },
+  {
+    "category": "Kuřecí steaky",
+    "name": "Smažený kuřecí řízek",
+    "contains": [
+      1,
+      3
+    ],
+    "source": "Smažený kuřecí řízek"
+  },
+  {
+    "category": "Směsi s kuřecím masem",
+    "name": "Kung pao",
+    "contains": [
+      6,
+      8
+    ],
+    "source": "Kung pao"
+  },
+  {
+    "category": "Směsi s kuřecím masem",
+    "name": "Pikantní",
+    "contains": [],
+    "source": "Pikantní"
+  },
+  {
+    "category": "Směsi s kuřecím masem",
+    "name": "Pražského uzenáře",
+    "contains": [
+      7
+    ],
+    "source": "Směs pražského uzenáře"
+  },
+  {
+    "category": "Směsi s kuřecím masem",
+    "name": "Topinka s pikantní směsí",
+    "contains": [
+      1,
+      7
+    ],
+    "source": "Topinky s pikantní směsí"
+  },
+  {
+    "category": "Další",
+    "name": "Bramborové knedlíky",
+    "contains": [
+      1,
+      3
+    ],
+    "source": "Bramborové knedlíky"
+  },
+  {
+    "category": "Další",
+    "name": "Ovocné knedlíky",
+    "contains": [
+      1,
+      3,
+      8
+    ],
+    "source": "Jahodové knedlíky"
+  },
+  {
+    "category": "Další",
+    "name": "Smažený sýr",
+    "contains": [
+      1,
+      3,
+      7
+    ],
+    "source": "Smažený sýr"
+  },
+  {
+    "category": "Další",
+    "name": "Smažený hermelín",
+    "contains": [
+      1,
+      3,
+      7
+    ],
+    "source": "Smažený hermelín"
+  },
+  {
+    "category": "Dezerty",
+    "name": "Zmrzlinový pohár",
+    "contains": [
+      7
+    ],
+    "source": "Odvozeno z receptury"
+  },
+  {
+    "category": "Dezerty",
+    "name": "Horké maliny",
+    "contains": [
+      7
+    ],
+    "source": "Odvozeno z receptury"
+  },
+  {
+    "category": "Něco na chuť",
+    "name": "Chipsy",
+    "contains": [],
+    "source": "Odvozeno z druhu pochutiny"
+  },
+  {
+    "category": "Něco na chuť",
+    "name": "Slané tyčinky",
+    "contains": [
+      1
+    ],
+    "source": "Odvozeno z druhu pochutiny"
+  },
+  {
+    "category": "Něco na chuť",
+    "name": "Arašídy",
+    "contains": [
+      5
+    ],
+    "source": "Odvozeno z druhu pochutiny"
+  },
+  {
+    "category": "Něco na chuť",
+    "name": "Pražené mandle",
+    "contains": [
+      8
+    ],
+    "source": "Odvozeno z druhu pochutiny"
+  }
+]

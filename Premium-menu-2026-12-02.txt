@@ -1,0 +1,51 @@
+PIZZA SPEED — PRÉMIOVÁ VARIANTA MENU
+
+Pizza-Speed-menu-2026-12-02-premium.pdf
+Pizza-Speed-menu-2026-12-02-premium-alergeny.pdf
+
+Obě verze: 4 strany A4 na výšku, bez spadávky a ořezových značek.
+Tisk ve skutečné velikosti, 100 %. Černé pozadí, jemná zlatá,
+písma Syne a Outfit podle webu www.pizzaspeed.cz.
+Písma jsou vložená, text je vektorový. PDF používá RGB, není PDF/X.
+Barevné plochy končí na hraně A4; pro tisk do krajů použijte bezokrajový
+tisk nebo dohodněte postup s tiskárnou. Návrh neobsahuje tiskové značky.
+Starší barevné a černobílé edice zůstávají zachované.
+
+ALERGENY — ZDROJ A PŘEDPOKLADY PRO PROVOZOVNU
+Základ: veřejný menu.json webu pizzaspeed.cz, načtený 2. 12. 2026,
+shodný se zdrojovým menu v repozitáři pizza-speed při zahájení úpravy.
+Převzaté údaje byly již na webu vedené jako odvozené (inferred), nikoli
+jako ověřená dodavatelská deklarace. Na žádost majitele byly doplněny
+následující předpoklady běžné receptury. Před tiskem porovnejte tyto
+údaje se skutečnými recepturami a etiketami používaných výrobků.
+
+Doplnění sdílená s webem:
+- Tatarka: 3, 10 (vejce a hořčice v běžné majonézové tatarce).
+  Mléko není automaticky součástí tatarky; přidat 7, pokud ho výrobek obsahuje.
+- Salátový dresink a Osvěžující salát: 7 (mléko podle zadání majitele).
+- Smažený kuřecí řízek, sýr a hermelín: doplněno 3, vejce v trojobalu.
+- Krokety, bramboráčky, bramborové a ovocné knedlíky: doplněno 3,
+  předpoklad vejce v těstě/obalu. U kupovaných výrobků ověřit etiketu.
+
+Doplnění jen pro restauraci (položky nejsou v nabídce webu):
+- Jizerská česnečka: 1, 7, 9 (chléb, sýr, předpoklad celeru ve vývaru).
+- Vývar: 1, 3, 9 (pšeničné vaječné nudle a celer).
+  Menu nabízí i rýži; uvedena je společná sada pro variantu s nudlemi.
+- Fuccacio: 1 (pšeničné těsto).
+- Zmrzlinový pohár a Horké maliny: 7 (mléčná zmrzlina / šlehačka).
+  Další alergeny zmrzliny závisí na použité příchuti a dodavateli.
+- Chipsy: prázdná sada pro neochucené bramborové chipsy.
+- Slané tyčinky: 1; arašídy: 5; pražené mandle: 8.
+  Ochucení, posyp nebo obalované varianty mohou mít jiné složení.
+
+Ovocné knedlíky jsou v restauraci sloučené, na webu mají tři příchutě.
+Všechny tři mají po úpravě stejnou sadu 1, 3, 8, proto je použita i zde.
+Pomlčka v PDF označuje prázdnou sadu uvedených alergenů, nikoli
+certifikaci bezalergenního jídla. Stopy a křížový kontakt nejsou doplňovány.
+Číselná legenda je na poslední straně PDF.
+Mapování všech jídel a pochutin: alergeny-2026-12-02.json.
+Nápoje nejsou předmětem nové číselné anotace.
+
+Ceny, názvy, složení a dříve schválené poznámky byly zachovány.
+Zdroj sazby: menu-print-2026-12-02-premium.html a
+menu-print-2026-12-02-premium-alergeny.html, složky fonts/ a brand/.
