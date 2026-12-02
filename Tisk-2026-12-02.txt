@@ -1,0 +1,24 @@
+PIZZA SPEED — RESTAURAČNÍ MENU — 2. 12. 2026
+
+Pizza-Speed-menu-2026-12-02.pdf
+Čtyři samostatné strany A4 na výšku, v pořadí 1–4.
+Pro náhled a běžný tisk. Tisk na 100 %, bez hlaviček a zápatí.
+
+Pizza-Speed-menu-2026-12-02-tisk.pdf
+Stejná sazba pro tiskárnu: čistý formát A4, spadávka 3 mm,
+ořezové značky, TrimBox a BleedBox. Arch přibližně 222 × 309 mm.
+Nevkládat další automatické přizpůsobení na A4 před ořezem.
+PDF má vložená písma a vektorový text. Barvy jsou RGB;
+převod podle tiskového profilu konkrétního papíru zajistí tiskárna.
+Soubor není deklarovaný jako PDF/X. Strany nejsou vyřazené do archu.
+
+Zdroj nové sazby: menu-print-2026-12-02.html
+Používá stávající složky fonts/ a brand/.
+Náhledy stran: preview-2026-12-02/
+
+Změněny ceny a varianty nápojů podle zadání, pochutiny +2 Kč.
+Mléko ke kávě, Bohemia Demi Sec a krabice/obal mají původní ceny.
+U Mercanto Fabio odstraněno pouze označení Novinka.
+Doplněno nádobí navíc, rezervace místa, upozornění na alergeny a web.
+Ceny a složení jídel zůstávají beze změny.
+Původní PDF, ODT i HTML zůstaly zachované pod původními názvy.
