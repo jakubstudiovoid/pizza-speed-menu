@@ -1,0 +1,25 @@
+PIZZA SPEED — RESTAURAČNÍ MENU — REVIZE 2. 12. 2026
+
+BAREVNÁ VERZE
+Pizza-Speed-menu-2026-12-02-v2.pdf — čtyři strany A4 pro běžný tisk.
+Pizza-Speed-menu-2026-12-02-v2-tisk.pdf — pro tiskárnu, spadávka a značky.
+
+ČERNOBÍLÁ VERZE (černý text, bílé pozadí)
+Pizza-Speed-menu-2026-12-02-v2-cb.pdf — čtyři strany A4 pro běžný tisk.
+Pizza-Speed-menu-2026-12-02-v2-cb-tisk.pdf — pro tiskárnu, spadávka a značky.
+
+Běžné A4 tiskněte ve skutečné velikosti (100 %).
+Soubory -tisk mají čistý formát A4, spadávku 3 mm, ořezové značky,
+TrimBox a BleedBox. Celkový arch je přibližně 222 × 309 mm.
+Před ořezem nepřizpůsobovat automaticky na A4.
+Písma jsou vložená, text je vektorový. PDF není deklarované jako PDF/X.
+Barevná verze používá RGB; převod na profil papíru zajistí tiskárna.
+Černobílá verze obsahuje pouze neutrální odstíny; pro tisk pouze černou
+barvou zvolte v tiskovém ovladači černobílý tisk / stupně šedi.
+Strany jsou v pořadí 1–4, bez vyřazení do tiskového archu.
+
+Krabice / obal je přesunutý mezi nádobí navíc a rezervaci.
+Věta o době čekání je přesunutá ze záhlaví do spodních poznámek.
+Ceny se oproti předchozí edici nezměnily. Starší soubory jsou zachované.
+Editovatelné zdroje: menu-print-2026-12-02-v2.html a
+menu-print-2026-12-02-v2-cb.html (používají složky fonts/ a brand/).
